@@ -1,5 +1,9 @@
+Sources
+* [Article on business layer, with diagram of .NET Framework application](https://www.thereformedprogrammer.net/architecture-of-business-layer-working-with-entity-framework/)
+
 First attempt
 ![](https://github.com/seblexis/count-post-its/blob/master/research/layer_diagram1.jpg)
 
 Explanation:
 * Each layer is it's own project
+* Service layer is also sometimes call "business rules"
