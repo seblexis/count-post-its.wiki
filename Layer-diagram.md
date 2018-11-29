@@ -18,3 +18,5 @@ Questions:
 Explanation:
 * Distinction into presentation, business and data tier
 * Business tier takes care of the business logic. It is seperated into: Business logic layer, data layer, and value object
+* _Judgement_: we don't need data tier.
+* _Judgement_: we might not need data layer as it is about access to data tier. We don't have a data tier
