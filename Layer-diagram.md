@@ -6,4 +6,4 @@ First attempt
 
 Explanation:
 * Each layer is it's own project
-* Service layer is also sometimes call "business rules"
+* There is a distinction between service and business layer. Not quite sure what it is.
