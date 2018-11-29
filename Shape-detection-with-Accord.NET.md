@@ -3,7 +3,7 @@ using filename and assembly.GetManifestResourceStream
 
 2. Turn image into bitmap
 using Bitmap class  
-` Bitmap bitmap = new Bitmap(assembly.GetManifestResourceStream("SampleApp." + embeddedFileName));`  
+`Bitmap bitmap = new Bitmap(assembly.GetManifestResourceStream("SampleApp." + embeddedFileName));`  
 
 3. Turn bitmap into BitmapData
 * using Bitmap.LockBits  
