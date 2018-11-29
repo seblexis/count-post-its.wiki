@@ -17,4 +17,4 @@ Questions:
 
 Explanation:
 * Distinction into presentation, business and data tier
-* Business tier is seperated into: Business logic layer, data layer, and value object
+* Business tier takes care of the business logic. It is seperated into: Business logic layer, data layer, and value object
