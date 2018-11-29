@@ -11,4 +11,5 @@ A NuGet library for machine learning
 .NET Core or Framework?
 * Question: Do you need to use .NET Framework to use this NuGet?
 * Indication that it's .NET Core: Can be used both on Windows and Linux: [It can be used on Microsoft Windows, Xamarin, Unity3D, Windows Store applications, Linux or mobile.](https://github.com/accord-net/framework/blob/development/README.md)
+* Indication that it might be better to build in .NET Framework: [Shape detection sample project seems to be built in .NET Framework](https://github.com/accord-net/framework/blob/development/Samples/Imaging/Filters%20(Images)/app.config)
 
