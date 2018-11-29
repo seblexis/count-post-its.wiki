@@ -6,4 +6,5 @@ First attempt
 
 Explanation:
 * Each layer is it's own project
-* There is a distinction between service and business layer. Not quite sure what it is.
+* [Some](https://www.thereformedprogrammer.net/architecture-of-business-layer-working-with-entity-framework/) distinguish between service and business layer. Not quite sure what it is.
+* [Others](https://martinfowler.com/eaaCatalog/serviceLayer.html) talk of the service layer "encapsulating the business logic"
