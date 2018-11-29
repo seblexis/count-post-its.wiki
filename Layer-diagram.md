@@ -1,8 +1,7 @@
-Sources
-* [Article on business layer, with diagram of .NET Framework application](https://www.thereformedprogrammer.net/architecture-of-business-layer-working-with-entity-framework/)
-
-First attempt
+### First attempt
 ![](https://github.com/seblexis/count-post-its/blob/master/research/layer_diagram1.jpg)
+
+Source: [Article on business layer, with diagram of .NET Framework application](https://www.thereformedprogrammer.net/architecture-of-business-layer-working-with-entity-framework/)
 
 Explanation:
 * Each layer is it's own project
@@ -11,3 +10,11 @@ Explanation:
 
 Questions:
 * Is the distinction between service and data layer necessary? As Accord.NET provides classes for image recognition, there is no "sending" of pictures to some API which spits back a response ("3 rectangles"). Rather, the classes do that. Invoking a class can be seen as part of the service layer.
+
+### Second attempt 
+
+[Source](https://www.codeproject.com/articles/36847/%2fArticles%2f36847%2fThree-Layer-Architecture-in-C-NET-2) 
+
+Explanation:
+* Distinction into presentation, business and data tier
+* Business tier is seperated into: Business logic layer, data layer, and value object
