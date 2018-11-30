@@ -9,3 +9,10 @@
 * Colouring
   * Idea: We have a limited number of colour ranges for post its. Everything else is background.
   * Problem: What if the wall has the same or similar colour as some of the post its?
+  * Idea: User specifies colour of post-its or app only works for specific colour.
+* Test for confidence in your results: 
+  * Example: 90% yellow but only 5 post its
+* Overlapping
+  * count edges
+  * not MVP
+* 
